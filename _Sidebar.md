@@ -1,0 +1,5 @@
+- [Home](Home)
+- [Cauldrons](Cauldrons)
+- [Crafting](Crafting)
+- [Water Interactions](Water-Interactions)
+- [Changelog](Changelog)

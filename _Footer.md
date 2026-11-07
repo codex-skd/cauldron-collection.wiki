@@ -1,0 +1,1 @@
+Cauldron Collection is a port of [More Cauldrons](https://www.curseforge.com/minecraft/mc-mods/more-cauldrons) by Mrbysco (idea by EmosewaPixel), maintained by Stalking Dragons. Licensed under the MIT License.
