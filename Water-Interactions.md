@@ -28,6 +28,3 @@ Water is tinted by the biome around the cauldron.
 ## Not included
 
 Lava, powder snow and potion interactions of the vanilla cauldron are not part of this version.
-
----
-Cauldron Collection is a port of [More Cauldrons](https://www.curseforge.com/minecraft/mc-mods/more-cauldrons) by Mrbysco (idea by EmosewaPixel), maintained by Stalking Dragons. Licensed under the MIT License.

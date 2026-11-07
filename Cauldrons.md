@@ -27,6 +27,3 @@ Every material has an empty cauldron (an item you can craft and place) and a wat
 | Polished Andesite | 2.0 | 2.0 | Pickaxe | |
 
 Non-wood, non-glass cauldrons need the correct tool to drop, like the vanilla cauldron. All 19 empty cauldrons are in the **Cauldron Collection** creative tab.
-
----
-Cauldron Collection is a port of [More Cauldrons](https://www.curseforge.com/minecraft/mc-mods/more-cauldrons) by Mrbysco (idea by EmosewaPixel), maintained by Stalking Dragons. Licensed under the MIT License.
