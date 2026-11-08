@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.0.0-beta.1 (Minecraft 26.1.2, 26.2 and 26.3)
+## 1.0.0 (Minecraft 26.1.2, 26.2 and 26.3)
 
-- Ports of Cauldron Collection to Minecraft 26.1.2 (Forge 64.1.4), 26.2 (Forge 65.1.4) and 26.3 (Forge 66.0.11), with the same content as 1.21.1.
+- First stable release for Minecraft 26.1.2 (Forge 64.1.4), 26.2 (Forge 65.1.4) and 26.3 (Forge 66.0.11), with the same content as 1.21.1.
 
 ## 1.0.0 (Minecraft 1.20.1, Forge 47.4.23)
 

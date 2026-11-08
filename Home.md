@@ -8,9 +8,9 @@ Cauldron Collection adds cauldrons made of 19 different materials: six woods, go
 |---|---|---|---|---|
 | 1.21.1 | Forge 52.1.21 | 1.0.0 | 21 | `minecraft/1.21.1/forge-52.1.21/main` |
 | 1.20.1 | Forge 47.4.23 | 1.0.0 | 17 | `minecraft/1.20.1/forge-47.4.23/main` |
-| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.1 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
-| 26.2 | Forge 65.1.4 | 0.0.0-beta.1 | 25 | `minecraft/26.2/forge-65.1.4/main` |
-| 26.3 | Forge 66.0.11 | 0.0.0-beta.1 | 25 | `minecraft/26.3/forge-66.0.11/main` |
+| 26.1.2 | Forge 64.1.4 | 1.0.0 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.2 | Forge 65.1.4 | 1.0.0 | 25 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.3 | Forge 66.0.11 | 1.0.0 | 25 | `minecraft/26.3/forge-66.0.11/main` |
 
 All versions share the same content: the same 19 cauldrons, water interactions, recipes and drops. They differ only in the Minecraft and loader they target. A NeoForge 1.21.1 build is planned.
 
