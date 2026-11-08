@@ -6,7 +6,7 @@ Cauldron Collection adds cauldrons made of 19 different materials: six woods, go
 
 | Minecraft | Loader | Cauldron Collection | Branch |
 |---|---|---|---|
-| 1.21.1 | Forge 52.1.21 | 0.0.0-beta.1 | `minecraft/1.21.1/forge-52.1.21/main` |
+| 1.21.1 | Forge 52.1.21 | 1.0.0 | `minecraft/1.21.1/forge-52.1.21/main` |
 
 A NeoForge 1.21.1 build is planned.
 
@@ -18,6 +18,7 @@ A NeoForge 1.21.1 build is planned.
 | Forge | 52.1.21 or newer |
 | Java | 21 |
 | Other mods | None |
+| Languages | English, Spanish (es_es, es_mx, es_ar, es_cl, es_ec, es_uy, es_ve), Simplified Chinese |
 
 The mod is required on both client and server.
 
