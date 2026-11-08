@@ -1,6 +1,6 @@
 # Cauldrons
 
-> Applies to all versions (Minecraft 1.21.1, Forge 52.1.21).
+> Applies to all versions (Minecraft 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3).
 
 Every material has an empty cauldron (an item you can craft and place) and a water cauldron with three fill levels. The water cauldron is not an item: it appears when you fill an empty cauldron. When it is emptied it always turns back into the empty cauldron of the same material, never into a vanilla cauldron.
 

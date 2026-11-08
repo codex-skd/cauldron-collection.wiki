@@ -1,6 +1,6 @@
 # Water Interactions
 
-> Applies to all versions (Minecraft 1.21.1, Forge 52.1.21).
+> Applies to all versions (Minecraft 1.20.1, 1.21.1, 26.1.2, 26.2 and 26.3).
 
 Cauldron Collection cauldrons behave like the vanilla water cauldron.
 
