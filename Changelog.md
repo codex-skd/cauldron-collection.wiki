@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.0 (NeoForge and Fabric)
+
+- First stable release for NeoForge (1.21.1, 26.1.2, 26.2, 26.3) and Fabric (1.21.1, 26.1.2, 26.2, 26.3), with the same content as the Forge versions.
+
 ## 1.0.0 (Minecraft 26.1.2, 26.2 and 26.3)
 
 - First stable release for Minecraft 26.1.2 (Forge 64.1.4), 26.2 (Forge 65.1.4) and 26.3 (Forge 66.0.11), with the same content as 1.21.1.
