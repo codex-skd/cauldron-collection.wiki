@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (all Minecraft versions and loaders)
+
+- Translations: added Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean and Traditional Chinese; the mod now covers the 12 standard languages. No gameplay changes.
+
 ## 1.0.0 (NeoForge and Fabric)
 
 - First stable release for NeoForge (1.21.1, 26.1.2, 26.2, 26.3) and Fabric (1.21.1, 26.1.2, 26.2, 26.3), with the same content as the Forge versions.
