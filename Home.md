@@ -16,6 +16,7 @@ Cauldron Collection adds cauldrons made of 19 different materials: six woods, go
 | 26.2 | NeoForge 26.2.0.57 | 1.0.1 | 25 | `minecraft/26.2/neoforge-26.2.0.57/main` |
 | 26.3 | NeoForge 26.3.0.26-beta | 1.0.1 | 25 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
 | 1.21.1 | Fabric 0.19.5 (Fabric API) | 1.0.1 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 1.20.1 | Fabric 0.16.14 (Fabric API) | 0.0.0-beta.1 | 17 | `minecraft/1.20.1/fabric-0.16.14/main` |
 | 26.1.2 | Fabric 0.19.5 (Fabric API) | 1.0.1 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
 | 26.2 | Fabric 0.19.5 (Fabric API) | 1.0.1 | 25 | `minecraft/26.2/fabric-0.19.5/main` |
 | 26.3 | Fabric 0.19.5 (Fabric API) | 1.0.1 | 25 | `minecraft/26.3/fabric-0.19.5/main` |

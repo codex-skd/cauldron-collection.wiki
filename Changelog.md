@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.0-beta.1 (Minecraft 1.20.1, Fabric 0.16.14)
+
+- First beta of the Fabric 1.20.1 port, with the same content as the other versions.
+
 ## 1.0.1 (all Minecraft versions and loaders)
 
 - Translations: added Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean and Traditional Chinese; the mod now covers the 12 standard languages. No gameplay changes.
