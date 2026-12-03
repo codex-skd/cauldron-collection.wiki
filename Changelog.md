@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (all versions) and 0.0.0-beta.3 (Minecraft 1.20.1, Fabric 0.16.14)
+
+- Added the mod icon (shown in the mod list) and refreshed the description header. No gameplay changes.
+
 ## 1.0.2 (all versions) and 0.0.0-beta.2 (Minecraft 1.20.1, Fabric 0.16.14)
 
 - Translations: removed the extra regional Spanish variants (es_ar, es_cl, es_ec, es_uy, es_ve); the mod keeps English plus the 12 standard languages. No gameplay changes.
